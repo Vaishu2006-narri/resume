@@ -10,7 +10,7 @@ programming, data structures, and AI/ML.
 🎓 Education
 Bachelor of Technology (B.Tech) -- Computer Science Engineering
 Vignan's Institute of Management and Technology for Women\
-- Expected Graduation: 2028 - CGPA: 8.6
+- Expected Graduation: 2028 - CGPA: 8.45
 🛠️ Technical Skills
 - Programming: C, Python, Java (Basics)
 - Core Concepts: Data Structures
