@@ -1,4 +1,9 @@
 # Vaishnavi Narri | Portfolio 👩‍💻
+<p align="center">
+  <img src="images/profile.jpg"
+       alt="Vaishnavi Narri"
+       width="180">
+</p>
 
 Welcome to my portfolio! I'm **Vaishnavi Narri**, a Computer Science Engineering student passionate about **Artificial Intelligence and Machine Learning**. I enjoy exploring new technologies, solving real-world problems, and building innovative solutions.
 
