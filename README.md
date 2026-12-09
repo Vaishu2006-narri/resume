@@ -1,6 +1,6 @@
 # Vaishnavi Narri | Portfolio 👩‍💻
 <p align="center">
-  <img src="images/profile.jpg"
+  <img src="profile.jpg"
        alt="Vaishnavi Narri"
        width="180">
 </p>
